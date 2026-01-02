@@ -1,0 +1,22 @@
+{
+"short_name": "AuraFit",
+"name": "AuraFit Pro Training",
+"start_url": "./index.html",
+"display": "standalone",
+"theme_color": "#0c0f0c",
+"background_color": "#0c0f0c",
+"orientation": "portrait",
+"icons": [
+{
+"src": "logo512.png?v=1",
+"type": "image/png",
+"sizes": "512x512",
+"purpose": "any maskable"
+},
+{
+"src": "logo512.png?v=1",
+"type": "image/png",
+"sizes": "192x192"
+}
+]
+}

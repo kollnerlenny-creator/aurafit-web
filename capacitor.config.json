@@ -1,0 +1,6 @@
+{
+"appId": "com.aurafit.app",
+"appName": "AuraFit",
+"webDir": "build",
+"bundledWebRuntime": false
+}
