@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/aura-fit/static/css/main.4c2bf1e3.css",
+    "main.js": "/aura-fit/static/js/main.ce76db0a.js",
+    "static/js/453.0401c047.chunk.js": "/aura-fit/static/js/453.0401c047.chunk.js",
+    "index.html": "/aura-fit/index.html",
+    "main.4c2bf1e3.css.map": "/aura-fit/static/css/main.4c2bf1e3.css.map",
+    "main.ce76db0a.js.map": "/aura-fit/static/js/main.ce76db0a.js.map",
+    "453.0401c047.chunk.js.map": "/aura-fit/static/js/453.0401c047.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4c2bf1e3.css",
+    "static/js/main.ce76db0a.js"
+  ]
+}
